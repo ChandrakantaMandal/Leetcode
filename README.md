@@ -3,15 +3,18 @@
 ## 📊 LeetCode Statistics
 
 <p align="center">
-  <a href="https://github.com/ChandrakantaMandal/Leetcode/blob/main/stats.json">
-   <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FChandrakantaMandal%2FLeetcode%2Fmain%2Fstats.json&query=%24.leetcode.solved&label=Total%20Solved&style=for-the-badge&logo=leetcode&logoColor=white&color=8B5CF6" alt="Total Solved" />
+  <a href="https://github.com/ChandrakantaMandal/Leetcode">
+    <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FChandrakantaMandal%2FLeetcode%2Fmain%2Fstats.json&query=%24.leetcode.solved&label=Total%20Solved&style=for-the-badge&logo=leetcode&logoColor=white&color=8B5CF6&cacheSeconds=300" alt="Total Solved" />
   </a>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FChandrakantaMandal%2FLeetcode%2Fmain%2Fstats.json&query=%24.leetcode.easy&label=Easy&style=for-the-badge&logo=leetcode&logoColor=white&color=00B8A3" alt="Easy Solved" />
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FChandrakantaMandal%2FLeetcode%2Fmain%2Fstats.json&query=%24.leetcode.medium&label=Medium&style=for-the-badge&logo=leetcode&logoColor=white&color=FFC01E" alt="Medium Solved" />
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FChandrakantaMandal%2FLeetcode%2Fmain%2Fstats.json&query=%24.leetcode.hard&label=Hard&style=for-the-badge&logo=leetcode&logoColor=white&color=EF4743" alt="Hard Solved" />
+  <a href="https://github.com/ChandrakantaMandal/Leetcode/tree/main">
+    <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FChandrakantaMandal%2FLeetcode%2Fmain%2Fstats.json&query=%24.leetcode.easy&label=Easy&style=for-the-badge&logo=leetcode&logoColor=white&color=00B8A3&cacheSeconds=300" alt="Easy" />
+  </a>
+  <a href="https://github.com/ChandrakantaMandal/Leetcode/tree/main">
+    <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FChandrakantaMandal%2FLeetcode%2Fmain%2Fstats.json&query=%24.leetcode.medium&label=Medium&style=for-the-badge&logo=leetcode&logoColor=white&color=FFC01E&cacheSeconds=300" alt="Medium" />
+  </a>
+  <a href="https://github.com/ChandrakantaMandal/Leetcode/tree/main">
+    <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FChandrakantaMandal%2FLeetcode%2Fmain%2Fstats.json&query=%24.leetcode.hard&label=Hard&style=for-the-badge&logo=leetcode&logoColor=white&color=EF4743&cacheSeconds=300" alt="Hard" />
+  </a>
 </p>
 
 ## 📚 Solved Problems
